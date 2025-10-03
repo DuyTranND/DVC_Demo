@@ -1,0 +1,6 @@
+outs:
+- md5: 954508f8938d6b85bbee99b6dee0cd3f
+  size: 2406882
+  isexec: true
+  hash: md5
+  path: model_v1.npy

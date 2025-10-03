@@ -1,0 +1,6 @@
+outs:
+- md5: 913f1a6a7054a7d9a5a4eb68c3342b3b
+  size: 76
+  isexec: true
+  hash: md5
+  path: metrics_v1.json
